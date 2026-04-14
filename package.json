@@ -1,0 +1,30 @@
+{
+  "name": "api-projects",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Enterprise Resource Planning system built with the PERN stack",
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm run dev -w apps/api\" \"npm run dev -w apps/client\"",
+    "api": "npm run dev -w apps/api",
+    "client": "npm run dev -w apps/client",
+    "install:all": "npm install",
+    "clean": "rm -rf node_modules apps/*/node_modules"
+  },
+  "keywords": [
+    "erp",
+    "pern",
+    "javascript",
+    "monorepo"
+  ],
+  "author": "John Fritz C. Capillanes",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  },
+  "dependencies": {
+    "@tabler/icons-react": "^3.41.1"
+  }
+}
