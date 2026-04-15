@@ -22,9 +22,14 @@ The goal of this project is to provide a clean, "premium" starting point for dev
 
 1. **Clone the repository:**
 
+    - Click the **"Use this template"** button at the top of this repo
+    - Select **"Create a new repository"**
+    - Fill in your project name and visibility
+    - Clone your new repo locally:
+
     ```bash
-    git clone [https://github.com/ProjectFuritsu/MonoRepo-boilerplate.git](https://github.com/ProjectFuritsu/MonoRepo-boilerplate.git)
-    cd MonoRepo-boilerplate
+    git clone https://github.com/YOUR-USERNAME/YOUR-NEW-PROJECT.git
+    cd YOUR-NEW-PROJECT
     ```
 
 2. **Intall Dependencies:**
